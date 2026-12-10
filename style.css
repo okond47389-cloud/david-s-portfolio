@@ -1,0 +1,873 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+  background-color: #F4F7FC;
+}
+@media  (max-width:765px) {
+    /* HEADER */
+    header >.df{
+    display: flex;
+     padding: 10px;
+     flex-wrap: wrap;
+    }
+    header >.df >h1{
+        font-size: 23px;
+    }
+    header >.df >nav{
+        margin-left: 10px;
+    }
+    header >.df >nav >a{
+        font-size: 14px;
+    }
+
+    /* HEAD */
+  header > #head  {
+        display: flex;
+        flex-direction: column;
+        margin-top: 130PX;
+        margin-right: 40px;
+    }
+    header >#head >#fonts >h2{
+        font-size: 20px;
+    }
+    header >#head >#fonts >h1{
+        font-size: 22px;
+    }
+
+    header >#head >#fonts >h4{
+        font-size: 17px;
+    }
+    header >#head >#fonts >p{
+        font-size: 12px;
+        width: 80%;
+    }
+
+    header >#head >.img1 >img{
+       width: 0px;
+       height: 0px;
+        margin-left: 70px;
+    }
+
+    /* MAIN */
+     main >#one >h1{
+        font-size: 24px;
+     }
+     main >#one >p{
+        font-size: 12.5px;
+        width: 80%;
+     }
+     main >.ac >#tab1 >h2{
+        font-size: 17px;
+     }
+       main >.ac >#tab1 >p{
+        font-size: 12px;
+       }
+
+     main >.ac >#tab2 >h2{
+        font-size: 15px;
+     }
+     main >.ac >#tab2 >p{
+        font-size: 11px;
+       }
+     main >.ac >#tab3 >h2{
+        font-size: 15px;
+     }
+       main >.ac >#tab3 >p{
+        font-size: 11px;
+     }
+
+    /* SECTION */
+    section {
+        display: flex;
+        flex-direction: column;
+    }
+
+    section >.step >h1{
+       font-size: 24px;
+    }
+
+    section >.step >p{
+        font-size: 14px;
+        width: 80%;
+    }
+
+    section >.container{
+        margin-left: 50px;
+    } 
+    section >.container >.skill >.ski >h2{
+        font-size: 16px;
+    }
+
+    section >.container >.skill >.ski >.progress {
+        width: 300px;
+    }
+
+    /* SERVICE */
+    #service >#ser1 >h1{
+        font-size: 24px;
+    }
+
+     #service >#ser1 >p{
+        font-size: 13px;
+        width: 80%;
+     }
+     #service >#ser2{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+     }
+
+     #service >#ser2 >#bo1{
+        width: 205px;
+     }
+     #service >#ser2 >#bo1{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+     }
+     #service >#ser2 >#bo1 >h2{
+        font-size: 16px;
+     }
+     #service >#ser2 >#bo1 >p{
+        font-size: 11px;
+     }
+     #service >#ser2 >#bo1 >hr{
+        margin-right: 20px;
+     }
+
+     #service >#ser2 >#bo1 >.but1 >button{
+        margin-right: 45px;
+     }
+     #service >#ser2 >#bo1 >.but1 >button >p{
+        font-size: 11px;
+     } 
+     #service >#ser2 >#bo1 >.but2 >button{
+        margin-right: 45px;
+     }
+     #service >#ser2 >#bo1 >.but2 >button >p{
+        font-size: 11px;
+     } 
+
+     
+     #service >#ser2 >#bo2{
+        width: 200px;
+     }
+     #service >#ser2 >#bo2{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+     }
+
+          #service >#ser2 >#bo2 >h2{
+        font-size: 15px;
+     }
+     #service >#ser2 >#bo2 >p{
+        font-size: 11px;
+     }
+
+     #service >#ser2 >#bo2 >.but3 >button{
+        margin-right: 45px;
+     }
+     #service >#ser2 >#bo2 >.but3 >button >p{
+        font-size: 11px;
+     } 
+     #service >#ser2 >#bo2 >.but4 >button{
+        margin-right: 45px;
+     }
+     #service >#ser2 >#bo2 >.but4 >button >p{
+        font-size: 11px;
+     } 
+
+          #service >#ser2 >#bo3 >h2{
+        font-size: 15px;
+     }
+     #service >#ser2 >#bo3 >p{
+        font-size: 11px;
+     }
+
+     #service >#ser2 >#bo3{
+        width: 200px;
+     }
+     #service >#ser2 >#bo3{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+     }
+     #service >#ser2 >#bo3 >.but5 >button{
+        margin-right: 45px;
+     }
+     #service >#ser2 >#bo3 >.but5 >button >p{
+        font-size: 11px;
+     } 
+     #service >#ser2 >#bo3 >.but6 >button{
+        margin-right: 45px;
+     }
+     #service >#ser2 >#bo3 >.but6 >button >p{
+        font-size: 11px;
+     } 
+
+     /* FOOTER */
+     footer >#fot1 >p{
+        font-size: 12px;
+     }
+     footer >#fot1 >h1{
+        font-size: 20px;
+        width: 80%;
+     }
+     footer >.foot-main >h4{
+        font-size: 12px;
+     }
+     footer >.foot-main >h1{
+        font-size: 24px;
+     }
+     footer >.foot-main >.p >p{
+        font-size: 11px;
+     }
+     footer >.foot-end >h2{
+        font-size: 14px;
+     }
+     footer >.foot-end >p{
+        font-size: 11px;
+     }
+}
+/* DF */
+header{
+    width: 100%;
+}
+header >.df{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #F4F7FC;
+    background: transparent;
+    backdrop-filter: blur(20px);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+   z-index: 1000;
+   border: 1px solid #bfbebe;
+} 
+.df >h1{
+    margin-left: 10px;
+    font-size: 30px;
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+}
+.df  >h1 >span{
+    color :#2563EB;}
+.df >nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 12px;
+    border-radius: 20px;
+}
+.df >nav >a{
+ text-decoration: none;
+ font-size: 12px;
+ color: black;
+ margin-right: 20px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+      position: relative;
+    width: max-content;
+}
+.df >nav >a::after{
+    content:"";
+    height: 2px;
+    margin-top: 2px;
+    width: 100%;
+    background: #111827;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+nav >a::after{
+    /* other style */
+    content: "";
+    scale: 0;
+    transition: scale 200ms ease;
+}
+a:hover::after{
+ scale: 1;
+}
+.df >nav >button{
+    margin-bottom: 3px;
+    margin-right: 15px;
+    width: 100px;
+    height: 25px;
+    border-radius: 5px;
+    border-style: none;
+    background: #111827;
+}
+.df  >nav >button >a{
+    text-decoration: none;
+    color: white;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+}
+nav >a{
+    animation-name: active-scroll;
+    animation-timeline: scroll(y);
+}
+
+.df >nav >button:hover{
+
+    background: #64748B;
+}
+
+/* head */
+#head{
+    margin-left: 20px;
+    margin-top: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#fonts >h2{
+    font-size: 30px;
+    font-family: "Hanken Grotesk", sans-serif;
+}
+#fonts >h1{
+    margin-top: 5px;
+    font-size: 40px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+
+}
+#fonts >h4{
+    font-size: 25px;
+    margin-top: 5px;
+}
+#fonts >p{
+    margin-top: 5px;
+    font-size: 16px;
+    width: 75%;
+}
+
+.img1 >img{
+    width: 400px;
+    margin-right: 150px;
+}
+
+/* MAIN */
+main{
+    margin-top: 150px;
+}
+#one{
+      margin-left: 20px;
+}
+#one >h1{
+    font-family: "Hanken Grotesk", sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+#one >p{
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+    line-height: 17px;
+    width: 50%;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+}
+
+.ac{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 60px;
+}
+
+#tab1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#tab1 > h2{
+    color: black;
+    font-size: 25px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+}
+#tab1 >p{
+    color: black;
+    font-size: 14px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+}
+
+#tab2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#tab2 > h2{
+    color: black;
+    font-size: 25px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+}
+#tab2 >p{
+    color: black;
+    font-size: 14px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+}
+
+#tab3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#tab3 > h2{
+    color: black;
+    font-size: 25px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+}
+#tab3 >p{
+   color: black;
+    font-size: 14px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+}
+
+
+/* SECTION */
+
+section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 70px;
+}
+
+.step {
+  margin-left: 25px;
+}
+.step >h1{
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+}
+
+.step >p{
+    font-size: 16px;
+    width: 70%;
+}
+.container{
+    margin-top: 30px;
+}
+
+.skill{
+    display: flex;
+}
+.skill >.ski > h2{
+   font-size: 16px;
+   margin-top: 20px;
+}
+
+.progress{
+    width: 400px;
+    height: 5px;
+    border-radius: 5px;
+    background: #95959595;
+    margin-top: 10px;
+    margin-right: 70px;
+}
+
+.progress >.html{
+    width: 90%;
+    height: 5px;
+    border-radius: 5px;
+    background: red;
+}
+
+.progress >.html >span{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    font-family: "Inter", sans-serif;
+    float: right;
+    background: #333;
+    margin-top: -10px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.progress >.css{
+    width: 75%;
+    height: 5px;
+    border-radius: 5px;
+    background: skyblue;
+}
+
+.progress >.css >span{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    font-family: "Inter", sans-serif;
+    float: right;
+    background: #333;
+    margin-top: -10px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.progress >.js{
+    width: 45%;
+    height: 5px;
+    border-radius: 5px;
+    background: yellow;
+}
+
+.progress >.js >span{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    font-family: "Inter", sans-serif;
+    float: right;
+    background: #333;
+    margin-top: -10px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#service{
+    margin-top: 150px;
+}
+
+#ser1{
+    margin-left: 20px;
+}
+
+#ser1 >h1{
+    font-size: 30px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+#ser1 >p{
+    font-size: 14px;
+    width: 40%;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    margin-top: 5px;
+}
+
+#ser2{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 70px;
+}
+#bo1{
+    color: #F4F7FC;
+    display: flex;
+    flex-direction: column;
+    background: rgba(4, 4, 4, 0.892);
+    height: 250px;
+    width: 230px;
+    border-radius: 18px;
+    border: 1px solid  grey;
+    backdrop-filter: blur(15px);
+    transition: 0.3s ease;
+}
+#bo1:hover{
+    transform: translateY(-6px);
+}
+#bo1 >h2{
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+     font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    margin-left: 7px;
+}
+#bo1 >p{
+    display: flex;
+    margin-top: 20px;
+    justify-content: center;
+    align-items: center;
+    line-height: 0.01px;
+    flex-direction: column;
+    font-size: 10px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    margin-left: 7px;
+    letter-spacing: 0.5px;
+}
+#bo1 >hr{
+    width: 150px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 35px;
+    opacity: 0.5;
+}
+.but1 >button{
+    margin-top: 20px;
+    font-size: 12px;
+    color: #F4F7FC;
+    background: #333;
+    border: 1px solid #333;
+    border-radius: 5px;
+    width: 120px;
+    height: 30px;
+    margin-left: 50px;
+}
+
+.but2 >button{
+    margin-top: 10px;
+    font-size: 12px;
+    color: #F4F7FC;
+    background: #333;
+    border: 1px solid #333;
+    border-radius: 5px;
+    width: 120px;
+    height: 30px;
+    margin-left: 50px;
+}
+
+
+#bo2{
+    color: #F4F7FC;
+    display: flex;
+    flex-direction: column;
+    background: rgba(4, 4, 4, 0.892);
+    height: 250px;
+    width: 230px;
+    border-radius: 18px;
+    border: 1px solid  grey;
+    backdrop-filter: blur(15px);
+    transition: 0.3s ease;
+}
+#bo2:hover{
+    transform: translateY(-6px);
+}
+#bo2 >h2{
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+     font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    margin-left: 7px;
+}
+#bo2 >p{
+    display: flex;
+    margin-top: 20px;
+    justify-content: center;
+    align-items: center;
+    line-height: 0.01px;
+    flex-direction: column;
+    font-size: 10px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    margin-left: 7px;
+    letter-spacing: 0.5px;
+}
+#bo2 >hr{
+    width: 150px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 35px;
+    opacity: 0.5;
+}
+.but3 >button{
+    margin-top: 20px;
+    font-size: 12px;
+    color: #F4F7FC;
+    background: #333;
+    border: 1px solid #333;
+    border-radius: 5px;
+    width: 120px;
+    height: 30px;
+    margin-left: 50px;
+}
+
+.but4 >button{
+    margin-top: 10px;
+    font-size: 12px;
+    color: #F4F7FC;
+    background: #333;
+    border: 1px solid #333;
+    border-radius: 5px;
+    width: 120px;
+    height: 30px;
+    margin-left: 50px;
+}
+
+
+#bo3{
+    color: #F4F7FC;
+    display: flex;
+    flex-direction: column;
+    background: rgba(4, 4, 4, 0.892);
+    height: 250px;
+    width: 230px;
+    border-radius: 18px;
+    border: 1px solid  grey;
+    backdrop-filter: blur(15px);
+    transition: 0.3s ease;
+}
+#bo3:hover{
+    transform: translateY(-6px);
+}
+#bo3 >h2{
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+     font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    margin-left: 7px;
+}
+#bo3 >p{
+    display: flex;
+    margin-top: 20px;
+    justify-content: center;
+    align-items: center;
+    line-height: 0.2px;
+    flex-direction: column;
+    font-size: 10px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    margin-left: 7px;
+    letter-spacing: 0.5px;
+}
+#bo3 >hr{
+    width: 150px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 35px;
+    opacity: 0.5;
+}
+.but5 >button{
+    margin-top: 20px;
+    font-size: 12px;
+    color: #F4F7FC;
+    background: #333;
+    border: 1px solid #333;
+    border-radius: 5px;
+    width: 120px;
+    height: 30px;
+    margin-left: 50px;
+}
+
+.but6 >button{
+    margin-top: 10px;
+    font-size: 12px;
+    color: #F4F7FC;
+    background: #333;
+    border: 1px solid #333;
+    border-radius: 5px;
+    width: 120px;
+    height: 30px;
+    margin-left: 50px;
+}
+
+footer{
+    margin-top: 200px;
+}
+footer >hr{
+    margin-top: 10px;
+}
+
+#fot1 >p{
+    margin-left: 20px;
+    font-size: 17px;
+    font-family: "Inter", sans-serif;
+}
+#fot1 >h1{
+    margin-left: 20px;
+    font-size: 25px;
+    margin-top: 7px;
+    font-family: "Poppins", sans-serif;
+}
+
+.foot-main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 80px;
+}
+
+.foot-main >h4{
+    font-size: 18px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+}
+
+.foot-main >h1{
+    font-size: 30px;
+    margin-top: 7px;
+    font-family: "Inter", sans-serif;
+}
+.foot-main >.p{
+    margin-top: 8px;
+}
+.foot-main >.p >p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 13px;
+    line-height: 20px;
+    font-family: "Poppins", sans-serif;
+}
+
+.foot-end{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+.foot-end >h2{
+    font-size: 20px;
+    font-family: "Inter", sans-serif;
+      margin-bottom: 7px;
+}
+
+.foot-end>p{
+    font-size: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 16px;
+     font-family: "Inter", sans-serif;
+}
