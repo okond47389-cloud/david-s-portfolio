@@ -5,6 +5,7 @@
 }
 body{
   background-color: #F4F7FC;
+  min-height: 100vh;
 }
 @media  (max-width:765px) {
     /* HEADER */
@@ -42,13 +43,12 @@ body{
     }
     header >#head >#fonts >p{
         font-size: 12px;
-        width: 80%;
+        width: 95%;
     }
 
     header >#head >.img1 >img{
-       width: 0px;
-       height: 0px;
-        margin-left: 70px;
+       width: 330px;
+        margin-left: 100px;
     }
 
     /* MAIN */
@@ -57,7 +57,7 @@ body{
      }
      main >#one >p{
         font-size: 12.5px;
-        width: 80%;
+        width: 95%;
      }
      main >.ac >#tab1 >h2{
         font-size: 17px;
@@ -91,7 +91,7 @@ body{
 
     section >.step >p{
         font-size: 14px;
-        width: 80%;
+        width: 90%;
     }
 
     section >.container{
@@ -103,6 +103,9 @@ body{
 
     section >.container >.skill >.ski >.progress {
         width: 300px;
+    }
+    section >.container >.skill >.ski >.progress >.html >span{
+        font-size: 9px;
     }
 
     /* SERVICE */
@@ -218,7 +221,7 @@ body{
      }
      footer >#fot1 >h1{
         font-size: 20px;
-        width: 80%;
+        width: 70%;
      }
      footer >.foot-main >h4{
         font-size: 12px;
@@ -253,10 +256,11 @@ header >.df{
     width: 100%;
    z-index: 1000;
    border: 1px solid #bfbebe;
+   padding: 10px;
 } 
 .df >h1{
     margin-left: 10px;
-    font-size: 30px;
+    font-size: 35px;
     font-family: "Inter", sans-serif;
     font-weight: 700;
 }
@@ -271,7 +275,7 @@ header >.df{
 }
 .df >nav >a{
  text-decoration: none;
- font-size: 12px;
+ font-size: 14px;
  color: black;
  margin-right: 20px;
   font-family: "Inter", sans-serif;
@@ -333,23 +337,24 @@ nav >a{
     align-items: center;
 }
 #fonts >h2{
-    font-size: 30px;
+    font-size: 32px;
     font-family: "Hanken Grotesk", sans-serif;
 }
 #fonts >h1{
     margin-top: 5px;
-    font-size: 40px;
+    font-size: 45px;
     font-family: "Poppins", sans-serif;
     font-weight: 600;
 
 }
 #fonts >h4{
-    font-size: 25px;
+    font-size: 30px;
+    font-family: "Hanken Grotesk", sans-serif;
     margin-top: 5px;
 }
 #fonts >p{
-    margin-top: 5px;
-    font-size: 16px;
+    margin-top: 8px;
+    font-size: 19px;
     width: 75%;
 }
 
@@ -367,17 +372,17 @@ main{
 }
 #one >h1{
     font-family: "Hanken Grotesk", sans-serif;
-    font-size: 30px;
+    font-size: 35px;
     font-weight: 600;
 }
 
 #one >p{
     display: flex;
     flex-direction: column;
-    font-size: 12px;
+    font-size: 18px;
     line-height: 17px;
-    width: 50%;
-    font-family: "Poppins", sans-serif;
+    width: 60%;
+    font-family: "Hanken Grotesk", sans-serif;
     font-weight: 400;
 }
 
@@ -397,13 +402,13 @@ main{
 
 #tab1 > h2{
     color: black;
-    font-size: 25px;
+    font-size: 30px;
     font-family: "Poppins", sans-serif;
     font-weight: 500;
 }
 #tab1 >p{
     color: black;
-    font-size: 14px;
+    font-size: 17px;
     font-family: "Poppins", sans-serif;
     font-weight: 500;
 }
@@ -417,13 +422,13 @@ main{
 
 #tab2 > h2{
     color: black;
-    font-size: 25px;
+    font-size: 30px;
     font-family: "Poppins", sans-serif;
     font-weight: 500;
 }
 #tab2 >p{
     color: black;
-    font-size: 14px;
+    font-size: 17px;
     font-family: "Poppins", sans-serif;
     font-weight: 500;
 }
@@ -437,13 +442,13 @@ main{
 
 #tab3 > h2{
     color: black;
-    font-size: 25px;
+    font-size: 30px;
     font-family: "Poppins", sans-serif;
     font-weight: 500;
 }
 #tab3 >p{
    color: black;
-    font-size: 14px;
+    font-size: 17px;
     font-family: "Poppins", sans-serif;
     font-weight: 500;
 }
@@ -462,13 +467,14 @@ section{
   margin-left: 25px;
 }
 .step >h1{
-    font-size: 20px;
+    font-size: 35px;
     font-weight: 600;
     font-family: "Inter", sans-serif;
 }
 
 .step >p{
-    font-size: 16px;
+    font-size: 18px;
+    font-family: "Hanken Grotesk", sans-serif;
     width: 70%;
 }
 .container{
@@ -479,7 +485,7 @@ section{
     display: flex;
 }
 .skill >.ski > h2{
-   font-size: 16px;
+   font-size: 18px;
    margin-top: 20px;
 }
 
@@ -565,13 +571,13 @@ section{
 }
 
 #ser1 >h1{
-    font-size: 30px;
+    font-size: 35px;
     font-family: "Poppins", sans-serif;
     font-weight: 600;
 }
 #ser1 >p{
-    font-size: 14px;
-    width: 40%;
+    font-size: 18px;
+    width: 45%;
     font-family: "Poppins", sans-serif;
     font-weight: 400;
     margin-top: 5px;
@@ -586,10 +592,12 @@ section{
 #bo1{
     color: #F4F7FC;
     display: flex;
+    justify-content: center;
+    align-items: center;
     flex-direction: column;
     background: rgba(4, 4, 4, 0.892);
     height: 250px;
-    width: 230px;
+    width: 270px;
     border-radius: 18px;
     border: 1px solid  grey;
     backdrop-filter: blur(15px);
@@ -606,7 +614,7 @@ section{
     font-size: 18px;
      font-family: "Poppins", sans-serif;
     font-weight: 600;
-    margin-left: 7px;
+
 }
 #bo1 >p{
     display: flex;
@@ -618,7 +626,6 @@ section{
     font-size: 10px;
     font-family: "Inter", sans-serif;
     font-weight: 400;
-    margin-left: 7px;
     letter-spacing: 0.5px;
 }
 #bo1 >hr{
@@ -627,7 +634,7 @@ section{
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-left: 35px;
+
     opacity: 0.5;
 }
 .but1 >button{
@@ -639,7 +646,6 @@ section{
     border-radius: 5px;
     width: 120px;
     height: 30px;
-    margin-left: 50px;
 }
 
 .but2 >button{
@@ -651,17 +657,18 @@ section{
     border-radius: 5px;
     width: 120px;
     height: 30px;
-    margin-left: 50px;
 }
 
 
 #bo2{
     color: #F4F7FC;
     display: flex;
+    justify-content: center;
+    align-items: center;
     flex-direction: column;
     background: rgba(4, 4, 4, 0.892);
     height: 250px;
-    width: 230px;
+    width: 270px;
     border-radius: 18px;
     border: 1px solid  grey;
     backdrop-filter: blur(15px);
@@ -675,7 +682,7 @@ section{
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 18px;
+    font-size: 20px;
      font-family: "Poppins", sans-serif;
     font-weight: 600;
     margin-left: 7px;
@@ -687,10 +694,9 @@ section{
     align-items: center;
     line-height: 0.01px;
     flex-direction: column;
-    font-size: 10px;
+    font-size: 11px;
     font-family: "Inter", sans-serif;
     font-weight: 400;
-    margin-left: 7px;
     letter-spacing: 0.5px;
 }
 #bo2 >hr{
@@ -699,7 +705,6 @@ section{
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-left: 35px;
     opacity: 0.5;
 }
 .but3 >button{
@@ -711,7 +716,6 @@ section{
     border-radius: 5px;
     width: 120px;
     height: 30px;
-    margin-left: 50px;
 }
 
 .but4 >button{
@@ -723,7 +727,6 @@ section{
     border-radius: 5px;
     width: 120px;
     height: 30px;
-    margin-left: 50px;
 }
 
 
