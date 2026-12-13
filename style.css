@@ -5,13 +5,15 @@
 }
 body{
   background-color: #F4F7FC;
-  margin: 0;
   overflow-x: hidden;
 }
 @media  (max-width:765px) {
+    body{
+       overflow-x: hidden; 
+    }
     /* HEADER */
     header >.df{
- 
+      
       padding: 10px 12px;
       flex-wrap: wrap;
     }
