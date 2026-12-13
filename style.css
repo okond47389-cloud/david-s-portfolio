@@ -13,7 +13,7 @@ body{
     }
     /* HEADER */
     header >.df{
-      
+       
       padding: 10px 12px;
       flex-wrap: wrap;
     }
@@ -239,7 +239,6 @@ header >.df{
     align-items: center;
     padding: 10px 15px;
     width: 100%;
-    max-width: 100%;
     background: #F4F7FC;
     background: transparent;
     backdrop-filter: blur(15px);
