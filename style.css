@@ -11,7 +11,7 @@ body{
 @media  (max-width:765px) {
     /* HEADER */
     header >.df{
-        display: flex;
+ 
       padding: 10px 12px;
       flex-wrap: wrap;
     }
@@ -45,14 +45,14 @@ body{
         font-size: 17px;
     }
     header >#head >#fonts >p{
-        font-size: 14px;
-        width: 98%;
+        font-size: 16px;
+        width: 100%;
     }
 
     header >#head >.img1 >img{
        width: 360px;
        height: 375px;
-        margin-left:120px ;
+        margin-left:110px ;
     }
 
     /* MAIN */
