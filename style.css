@@ -5,31 +5,39 @@
 }
 body{
   background-color: #F4F7FC;
-  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
 }
 @media  (max-width:765px) {
     /* HEADER */
     header >.df{
-    display: flex;
-     padding: 10px;
-     flex-wrap: wrap;
+        display: flex;
+      width: 100%;
+      padding: 10px 12px;
+      flex-wrap: wrap;
     }
     header >.df >h1{
-        font-size: 23px;
+        font-size: 25px;
     }
     header >.df >nav{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
         margin-left: 10px;
+        gap: 8px;
     }
     header >.df >nav >a{
-        font-size: 14px;
+        font-size: 12px;
+        margin-right: 10px;
     }
-
+ 
     /* HEAD */
   header > #head  {
         display: flex;
         flex-direction: column;
-        margin-top: 130PX;
-        margin-right: 40px;
+        margin-top: 110PX;
+   
     }
     header >#head >#fonts >h2{
         font-size: 20px;
@@ -42,13 +50,14 @@ body{
         font-size: 17px;
     }
     header >#head >#fonts >p{
-        font-size: 12px;
-        width: 95%;
+        font-size: 14px;
+        width: 98%;
     }
 
     header >#head >.img1 >img{
-       width: 330px;
-        margin-left: 100px;
+       width: 360px;
+       height: 360px;
+        margin-left:120px ;
     }
 
     /* MAIN */
@@ -56,8 +65,8 @@ body{
         font-size: 24px;
      }
      main >#one >p{
-        font-size: 12.5px;
-        width: 95%;
+        font-size: 14px;
+        width: 98%;
      }
      main >.ac >#tab1 >h2{
         font-size: 17px;
@@ -98,13 +107,19 @@ body{
         margin-left: 50px;
     } 
     section >.container >.skill >.ski >h2{
-        font-size: 16px;
+        font-size: 18px;
     }
 
     section >.container >.skill >.ski >.progress {
         width: 300px;
     }
     section >.container >.skill >.ski >.progress >.html >span{
+        font-size: 9px;
+    }
+        section >.container >.skill >.ski >.progress >.css >span{
+        font-size: 9px;
+    }
+        section >.container >.skill >.ski >.progress >.js >span{
         font-size: 9px;
     }
 
@@ -142,15 +157,9 @@ body{
         margin-right: 20px;
      }
 
-     #service >#ser2 >#bo1 >.but1 >button{
-        margin-right: 45px;
-     }
      #service >#ser2 >#bo1 >.but1 >button >p{
         font-size: 11px;
      } 
-     #service >#ser2 >#bo1 >.but2 >button{
-        margin-right: 45px;
-     }
      #service >#ser2 >#bo1 >.but2 >button >p{
         font-size: 11px;
      } 
@@ -172,21 +181,14 @@ body{
      #service >#ser2 >#bo2 >p{
         font-size: 11px;
      }
-
-     #service >#ser2 >#bo2 >.but3 >button{
-        margin-right: 45px;
-     }
      #service >#ser2 >#bo2 >.but3 >button >p{
         font-size: 11px;
      } 
-     #service >#ser2 >#bo2 >.but4 >button{
-        margin-right: 45px;
-     }
      #service >#ser2 >#bo2 >.but4 >button >p{
         font-size: 11px;
      } 
 
-          #service >#ser2 >#bo3 >h2{
+     #service >#ser2 >#bo3 >h2{
         font-size: 15px;
      }
      #service >#ser2 >#bo3 >p{
@@ -202,15 +204,9 @@ body{
         align-items: center;
         flex-direction: column;
      }
-     #service >#ser2 >#bo3 >.but5 >button{
-        margin-right: 45px;
-     }
      #service >#ser2 >#bo3 >.but5 >button >p{
         font-size: 11px;
      } 
-     #service >#ser2 >#bo3 >.but6 >button{
-        margin-right: 45px;
-     }
      #service >#ser2 >#bo3 >.but6 >button >p{
         font-size: 11px;
      } 
@@ -240,23 +236,20 @@ body{
      }
 }
 /* DF */
-header{
-    width: 100%;
-}
 header >.df{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 10px 15px;
+    width: 100%;
+    max-width: 100%;
     background: #F4F7FC;
     background: transparent;
-    backdrop-filter: blur(20px);
+    backdrop-filter: blur(15px);
     position: fixed;
     top: 0;
     left: 0;
-    width: 100%;
-   z-index: 1000;
    border: 1px solid #bfbebe;
-   padding: 10px;
 } 
 .df >h1{
     margin-left: 10px;
@@ -271,7 +264,6 @@ header >.df{
     justify-content: center;
     align-items: center;
     margin-top: 12px;
-    border-radius: 20px;
 }
 .df >nav >a{
  text-decoration: none;
@@ -318,10 +310,6 @@ a:hover::after{
     font-weight: 600;
     font-size: 12px;
 }
-nav >a{
-    animation-name: active-scroll;
-    animation-timeline: scroll(y);
-}
 
 .df >nav >button:hover{
 
@@ -360,7 +348,8 @@ nav >a{
 
 .img1 >img{
     width: 400px;
-    margin-right: 150px;
+    margin-right: 130px;
+    margin-top: 20px;
 }
 
 /* MAIN */
@@ -600,7 +589,6 @@ section{
     width: 270px;
     border-radius: 18px;
     border: 1px solid  grey;
-    backdrop-filter: blur(15px);
     transition: 0.3s ease;
 }
 #bo1:hover{
@@ -671,7 +659,6 @@ section{
     width: 270px;
     border-radius: 18px;
     border: 1px solid  grey;
-    backdrop-filter: blur(15px);
     transition: 0.3s ease;
 }
 #bo2:hover{
@@ -719,7 +706,7 @@ section{
 }
 
 .but4 >button{
-    margin-top: 10px;
+    margin-top: 12px;
     font-size: 12px;
     color: #F4F7FC;
     background: #333;
@@ -733,13 +720,14 @@ section{
 #bo3{
     color: #F4F7FC;
     display: flex;
+    justify-content: center;
+    align-items: center;
     flex-direction: column;
     background: rgba(4, 4, 4, 0.892);
     height: 250px;
-    width: 230px;
+    width: 270px;
     border-radius: 18px;
     border: 1px solid  grey;
-    backdrop-filter: blur(15px);
     transition: 0.3s ease;
 }
 #bo3:hover{
@@ -774,8 +762,6 @@ section{
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-left: 35px;
-    opacity: 0.5;
 }
 .but5 >button{
     margin-top: 20px;
@@ -786,11 +772,10 @@ section{
     border-radius: 5px;
     width: 120px;
     height: 30px;
-    margin-left: 50px;
 }
 
 .but6 >button{
-    margin-top: 10px;
+    margin-top: 20px;
     font-size: 12px;
     color: #F4F7FC;
     background: #333;
@@ -798,7 +783,6 @@ section{
     border-radius: 5px;
     width: 120px;
     height: 30px;
-    margin-left: 50px;
 }
 
 footer{
@@ -810,12 +794,12 @@ footer >hr{
 
 #fot1 >p{
     margin-left: 20px;
-    font-size: 17px;
+    font-size: 19px;
     font-family: "Inter", sans-serif;
 }
 #fot1 >h1{
     margin-left: 20px;
-    font-size: 25px;
+    font-size: 30px;
     margin-top: 7px;
     font-family: "Poppins", sans-serif;
 }
@@ -825,29 +809,29 @@ footer >hr{
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    margin-top: 80px;
+    margin-top: 90px;
 }
 
 .foot-main >h4{
-    font-size: 18px;
+    font-size: 20px;
     font-family: "Poppins", sans-serif;
     font-weight: 400;
 }
 
 .foot-main >h1{
-    font-size: 30px;
+    font-size: 35px;
     margin-top: 7px;
     font-family: "Inter", sans-serif;
 }
 .foot-main >.p{
-    margin-top: 8px;
+    margin-top: 14px;
 }
 .foot-main >.p >p{
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    font-size: 13px;
+    font-size: 14px;
     line-height: 20px;
     font-family: "Poppins", sans-serif;
 }
