@@ -3,14 +3,18 @@
     padding: 0;
     box-sizing: border-box;
 }
+html{
+    width: 100%;
+    overflow-x: clip;
+}
 body{
-  background-color: #F4F7FC;
-  overflow-x: hidden;
+    width: 100%;
+    min-height: 100vh;
+  overflow-x: clip;
 }
 @media  (max-width:765px) {
   header >.df{
-    width: 50%;
-    max-width: 50%;
+    padding: 10px;
     flex-wrap: wrap;
   }
   header >.df >h1{
@@ -31,7 +35,7 @@ body{
   header >#head{
     display: flex;
     flex-direction: column;
-    margin-top: 120px;
+    margin-top: 100px;
   }
   header  >#head >#fonts {
     display: flex;
@@ -47,12 +51,16 @@ body{
     font-size: 16px;
   }
   header >#head >#fonts >p{
-    font-size: 13px;
-    width: 80%;
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+    width: 100%;
   }
   header >#head >.img1 >img{
-    width: 300px;
-    height: 300px;
+    width: 310px;
+    height: 310px;
+    margin-left: 70px;
+
   } 
 
   /* MAIN */
@@ -60,12 +68,12 @@ body{
     font-size: 25px;
   }
   main >#one >p{
-    font-size: 13px;
-    width: 90%;
+    font-size: 11px;
+    width: 100%;
   }
   main >.ac{
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     background: #9b9b9b;
      height: 50px;
   }
@@ -73,19 +81,19 @@ body{
     font-size: 18px;
   } 
   main >.ac >#tab1 >p{
-    font-size: 13px;
+    font-size: 11px ;
   }
     main >.ac >#tab2 >h2{
     font-size: 18px;
   } 
   main >.ac >#tab2 >p{
-    font-size: 13px;
+    font-size: 11px;
   }
     main >.ac >#tab3 >h2{
     font-size: 18px;
   } 
   main >.ac >#tab3 >p{
-    font-size: 13px;
+    font-size: 11px;
   }
 
   /* SECTION */
@@ -94,20 +102,17 @@ body{
     flex-direction: column;
   }
   section >.step >h1 {
-    font-size: 25px;
+    font-size: 23px;
   }
   section >.step >p{
-    font-size: 15px;
+    font-size: 11px;
     width: 90%;
   }
 section >.container >.skill >.ski >h2{
     font-size: 18px;
 } 
-section >.container >.skill >.ski{
-    margin-left: 20px;
-}
 section >.container >.skill>.ski>.progress {
-    width: 250px;
+    width:  280px;
 }
 section >.container >.skill >.ski >.progress >.html >span{
     font-size: 11px;
@@ -247,7 +252,6 @@ header >.df{
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-top: 12px;
     gap: calc(20px);
 }
 .df >nav >a{
@@ -261,7 +265,6 @@ header >.df{
 .df >nav >a::after{
     content:"";
     height: 2px;
-    margin-top: 2px;
     width: 100%;
     background: #111827;
     position: absolute;
@@ -336,7 +339,7 @@ a:hover::after{
 
 /* MAIN */
 main{
-    margin-top: 150px;
+    margin-top: 80px;
 }
 #one{
       margin-left: 20px;
@@ -431,7 +434,7 @@ section{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-top: 70px;
+    margin-top: 50px;
 }
 
 .step {
@@ -534,7 +537,7 @@ section{
 }
 
 #service{
-    margin-top: 150px;
+    margin-top: 80px;
 }
 
 #ser1{
