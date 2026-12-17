@@ -59,7 +59,7 @@ body{
   header >#head >.img1 >img{
     width: 350px;
     height: 350px;
-    margin-left: 80px;
+    margin-left: 110px;
 
   } 
 
@@ -138,8 +138,8 @@ section >.container >.skill >.ski >.progress >.js >span{
     gap: calc(10px);
 }
 #service >#ser2 >#bo1{
-  width: 230px;
-  height: 250px;
+  width: 250px;
+  height: 265px;
 }
 #service >#ser2 >#bo1 >h2{
     font-size: 20px;
@@ -156,8 +156,8 @@ section >.container >.skill >.ski >.progress >.js >span{
 }
 
 #service >#ser2 >#bo2{
-  width: 230px;
-  height: 250px;
+  width: 250px;
+  height: 265px;
 }
 #service >#ser2 >#bo2 >h2{
     font-size: 20px;
@@ -176,7 +176,7 @@ section >.container >.skill >.ski >.progress >.js >span{
 
 #service >#ser2 >#bo3{
   width: 230px;
-  height: 240px;
+  height: 265px;
 }
 #service >#ser2 >#bo3 >h2{
     font-size: 20px;
